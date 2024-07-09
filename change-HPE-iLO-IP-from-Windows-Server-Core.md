@@ -1,5 +1,5 @@
 Just install HPONCFG and start hponcfg_gui.exe.
-This programm works fine with server core.
+This programm works fine at server core.
 
 no HPONCFG cli or ilorest necessary
 
